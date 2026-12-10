@@ -50,6 +50,10 @@ This project turns raw student marks into clear visuals and a short data story. 
 - `student_performance.csv` - dataset
 - `task3_output.pdf` - all output charts and insights
 
+## Output
+
+![Output](task3_output.png)
+
 ## Note
 
 The dataset is a small sample created for learning purposes.
